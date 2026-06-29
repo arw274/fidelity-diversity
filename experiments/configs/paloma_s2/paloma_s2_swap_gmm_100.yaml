@@ -1,0 +1,35 @@
+data:
+  ref_name: allenai/paloma/m2d2_s2orc_unsplit
+  ref_split: test
+  ref_subsets:
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.AI.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.AR.str-el.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CC.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CE.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CG.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CL.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CR.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CV.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CY.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.DB.jsonl.gz
+  ref_half: top
+  test_name: allenai/paloma/m2d2_s2orc_unsplit
+  test_split: test
+  test_subsets: 
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_astro-ph.CO.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_atom-ph.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_chen-ph.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_Philosophy.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cond-mat.soft.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_astro-ph.EP.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_Art.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cond-mat.quant-gas.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_astro-ph.HE.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cond-mat.stat-mech.jsonl.gz
+  test_half: bottom
+  swap: True
+model:
+  quantization: gmm
+  ks:
+  - 100
+  ic: 

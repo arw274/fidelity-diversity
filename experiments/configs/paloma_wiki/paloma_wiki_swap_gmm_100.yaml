@@ -1,0 +1,35 @@
+data:
+  ref_name: allenai/paloma/m2d2_wikipedia_unsplit
+  ref_split: test
+  ref_subsets:
+  - Natural_and_physical_sciences__Biology
+  - Natural_and_physical_sciences__Earth_sciences
+  - Natural_and_physical_sciences__Nature
+  - Natural_and_physical_sciences__Physical_sciences
+  - Mathematics_and_logic__Mathematics
+  - Mathematics_and_logic__Logic
+  - Technology_and_applied_sciences__Agriculture
+  - Technology_and_applied_sciences__Computing
+  - Technology_and_applied_sciences__Engineering
+  - Technology_and_applied_sciences__Transport
+  ref_half: top
+  test_name: allenai/paloma/m2d2_wikipedia_unsplit
+  test_split: test
+  test_subsets: 
+  - Culture_and_the_arts__Culture_and_Humanities
+  - Culture_and_the_arts__Games_and_Toys
+  - Culture_and_the_arts__Mass_media
+  - Culture_and_the_arts__Performing_arts
+  - Culture_and_the_arts__Sports_and_Recreation
+  - Culture_and_the_arts__The_arts_and_Entertainment
+  - Culture_and_the_arts__Visual_arts
+  - History_and_events__By_continent
+  - History_and_events__By_period
+  - History_and_events__By_region
+  test_half: bottom
+  swap: True
+model:
+  quantization: gmm
+  ks:
+  - 100
+  ic: 

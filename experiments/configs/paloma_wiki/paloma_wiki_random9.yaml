@@ -1,0 +1,36 @@
+data:
+  ref_name: allenai/paloma/m2d2_wikipedia_unsplit
+  ref_split: test
+  ref_subsets:
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Religion_and_belief_systems__Major_beliefs_of_the_world.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Natural_and_physical_sciences__Physical_sciences.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Culture_and_the_arts__Sports_and_Recreation.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Technology_and_applied_sciences__Engineering.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_History_and_events__By_region.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_History_and_events__By_continent.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_History_and_events__By_period.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Technology_and_applied_sciences__Computing.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Natural_and_physical_sciences__Biology.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Culture_and_the_arts__Games_and_Toys.jsonl.gz
+  ref_half: top
+  test_name: allenai/paloma/m2d2_wikipedia_unsplit
+  test_split: test
+  test_subsets: range
+  test_half: bottom
+model:
+  quantization: gmm
+  ks:
+  - 5
+  - 10
+  - 15
+  - 20
+  - 25
+  - 30
+  - 40
+  - 50
+  - 60
+  - 70
+  - 80
+  - 90
+  - 100
+  ic: bic

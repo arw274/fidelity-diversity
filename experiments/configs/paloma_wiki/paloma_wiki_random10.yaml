@@ -1,0 +1,37 @@
+data:
+  ref_name: allenai/paloma/m2d2_wikipedia_unsplit
+  ref_split: test
+  ref_subsets:
+  - Culture_and_the_arts__The_arts_and_Entertainment
+  - History_and_events__By_continent
+  - Health_and_fitness__Self_care
+  - Religion_and_belief_systems__Belief_systems
+  - Culture_and_the_arts__Games_and_Toys
+  - Mathematics_and_logic__Logic
+  - History_and_events__By_period
+  - Culture_and_the_arts__Culture_and_Humanities
+  - Culture_and_the_arts__Sports_and_Recreation
+  - Culture_and_the_arts__Mass_media
+  ref_half: top
+  test_name: allenai/paloma/m2d2_wikipedia_unsplit
+  test_split: test
+  test_subsets: range
+  test_half: bottom
+  quantization: gmm
+model:
+  quantization: gmm
+  ks:
+  - 5
+  - 10
+  - 15
+  - 20
+  - 25
+  - 30
+  - 40
+  - 50
+  - 60
+  - 70
+  - 80
+  - 90
+  - 100
+  ic: bic

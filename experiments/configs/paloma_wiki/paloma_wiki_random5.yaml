@@ -1,0 +1,34 @@
+data:
+  ref_name: allenai/paloma/m2d2_wikipedia_unsplit
+  ref_split: test
+  ref_subsets:
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Human_activites__Human_activities.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Culture_and_the_arts__Culture_and_Humanities.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Human_activites__Impact_of_human_activity.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Health_and_fitness__Exercise.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_History_and_events__By_period.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Culture_and_the_arts__The_arts_and_Entertainment.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Health_and_fitness__Health_science.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Religion_and_belief_systems__Belief_systems.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Technology_and_applied_sciences__Transport.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_History_and_events__By_continent.jsonl.gz
+  ref_half: top
+  test_name: allenai/paloma/m2d2_wikipedia_unsplit
+  test_split: test
+  test_subsets: range
+model:
+  ks:
+  - 5
+  - 10
+  - 15
+  - 20
+  - 25
+  - 30
+  - 40
+  - 50
+  - 60
+  - 70
+  - 80
+  - 90
+  - 100
+  ic: bic

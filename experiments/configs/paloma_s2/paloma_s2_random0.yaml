@@ -1,0 +1,36 @@
+data:
+  ref_name: allenai/paloma/m2d2_s2orc_unsplit
+  ref_split: test
+  ref_subsets:
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.CY.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_astro-ph.SR.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_math.OA.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_physics.pop-ph.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_eess.SP.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.LG.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_q-bio.OT.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_stat.AP.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_cs.DL.jsonl.gz
+  - datasets/allenai/paloma/m2d2_s2orc_unsplit/test/test_physics.atom-ph.jsonl.gz
+  ref_half: top
+  test_name: allenai/paloma/m2d2_s2orc_unsplit
+  test_split: test
+  test_subsets: range
+  test_half: bottom
+model:
+  quantization: gmm
+  ks:
+  - 5
+  - 10
+  - 15
+  - 20
+  - 25
+  - 30
+  - 40
+  - 50
+  - 60
+  - 70
+  - 80
+  - 90
+  - 100
+  ic: bic

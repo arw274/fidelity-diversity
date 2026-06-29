@@ -1,0 +1,41 @@
+# Large data/output directories
+out/
+output/
+results/
+wandb/
+
+# Claude Code internal files
+.claude/
+
+# Stale pre-rename directory
+moe/
+
+# post/: include only the core scripts, exclude eval outputs, checkpoints, datasets
+post/*
+!post/evaluate.py
+!post/finetune.py
+!post/gen_problems.py
+!post/gen_solutions.py
+!post/load_problems.py
+!post/skipped.py
+!post/utils.py
+
+# experiments/data: dataset loaders and embedding scripts (not part of public release)
+experiments/data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Large binaries/installers
+Miniforge3-Linux-x86_64.sh
+
+# OS files
+.DS_Store
+
+# Junk
+=21
+tea_debug.log
+upload_gsm8k_to_hf.py

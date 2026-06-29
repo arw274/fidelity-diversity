@@ -1,0 +1,14 @@
+data:
+  no_split: true
+  ref_name: gsm8k_r100
+  ref_split: 
+  ref_subsets: null
+  test_name: gsm8k_r5
+  test_split: 
+  test_subsets: null
+model:
+  quantization: hdbscan
+  ks:
+  - 10
+  - 30
+  - 50

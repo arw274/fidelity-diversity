@@ -1,0 +1,12 @@
+data:
+  no_split: true
+  ref_name: gsm8k_r100
+  ref_split: 
+  ref_subsets: null
+  test_name: gsm8k_r1
+  test_split: 
+  test_subsets: null
+model:
+  quantization: empirical
+  blur: 0.001
+  sinkhorn: true

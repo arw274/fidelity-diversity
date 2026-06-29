@@ -1,0 +1,16 @@
+data:
+  no_split: true
+  ref_name: gsm8k_r100
+  ref_split: 
+  ref_subsets: null
+  test_name: gsm8k_r10
+  test_split: 
+  test_subsets: null
+model:
+  quantization: fps
+  ks:
+  - 64
+  - 128
+  - 256
+  - 512
+  - 1024

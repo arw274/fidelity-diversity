@@ -1,0 +1,39 @@
+data:
+  ref_name: allenai/paloma/m2d2_wikipedia_unsplit
+  ref_split: test
+  ref_subsets:
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Natural_and_physical_sciences__Nature.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Technology_and_applied_sciences__Transport.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Health_and_fitness__Human_medicine.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Health_and_fitness__Health_science.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Society_and_social_sciences__Social_sciences.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Culture_and_the_arts__Visual_arts.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Culture_and_the_arts__Culture_and_Humanities.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Mathematics_and_logic__Mathematics.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Culture_and_the_arts__Sports_and_Recreation.jsonl.gz
+  - datasets/allenai/paloma/m2d2_wikipedia_unsplit/test/test_Health_and_fitness__Nutrition.jsonl.gz
+  ref_half: top
+  test_name: allenai/paloma/m2d2_wikipedia_unsplit
+  test_split: test
+  test_subsets: range
+  test_half: bottom
+model:
+  quantization: gmm
+  ks:
+  - 5
+  - 10
+  - 15
+  - 20
+  - 25
+  - 30
+  - 40
+  - 50
+  - 60
+  - 70
+  - 80
+  - 90
+  - 100
+  ic: bic
+
+
+  
